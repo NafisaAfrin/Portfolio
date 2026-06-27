@@ -1,0 +1,67 @@
+/* All Common Css Start  */
+*{
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+
+}
+ul,ol{
+    list-style-type: none;
+}
+a,a:hover{
+    text-decoration: none;
+    display: inline-block;
+}
+h1,h2,h3,h4,h5,h6,p{
+    margin: 0;
+    padding: 0;
+    line-height: 0.8;
+}
+/* All Common css End  */
+/* Header Part Start  */
+.navbar-brand {
+  transition: transform 0.2s ease-in-out;
+}
+.navbar-brand:hover {
+  transform: translateY(-1px);
+}
+.nav-link {
+  position: relative;
+  transition: color 0.25s ease;
+}
+.btn-primary {
+  transition: all 0.3s ease;
+}
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(25, 27, 130, 0.25);
+}
+/* Header Part End  */
+/* Banner Part Start  */
+section[style*="background-image"] {
+  position: relative;
+  z-index: 1;
+}
+.btn-warning {
+  border-radius: 4px;
+  letter-spacing: 0.05em;
+  transition: all 0.25s ease;
+}
+.btn-warning:hover {
+  box-shadow: 0 0 15px rgba(255, 193, 7, 0.4);
+}
+
+/* Banner Part End  */
+/* Footer Part Start  */
+footer a {
+  transition: color 0.2s ease-in-out;
+}
+footer a:hover {
+  color: var(--bs-primary) !important;
+}
+footer .form-control {
+  border-radius: 4px;
+}
+/* Footer Part End */

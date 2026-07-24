@@ -1,8 +1,16 @@
-document.getElementById('copyright-year').textContent = new Date().getFullYear();
+const yearElement = document.getElementById('copyright-year');
+const timeElement = document.getElementById('current-time');
+
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
+
 function updateClock() {
     const now = new Date();
-    
-    document.getElementById('current-time').textContent = now.toLocaleTimeString();
+
+    if (timeElement) {
+        timeElement.textContent = now.toLocaleTimeString();
+    }
 }
 
 updateClock();

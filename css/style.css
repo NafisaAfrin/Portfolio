@@ -65,3 +65,67 @@ footer .form-control {
   border-radius: 4px;
 }
 /* Footer Part End */
+
+/* Portfolio page styling */
+body {
+  background-color: #f8fafc;
+  color: #14213d;
+}
+.hero-section,
+.page-hero {
+  background: linear-gradient(135deg, #f8fbff 0%, #eef4ff 100%);
+}
+.hero-banner,
+.banner-page {
+  min-height: 80vh;
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('../images/pexels-mikhail-nilov-8296970.jpg') center/cover no-repeat;
+}
+.portfolio-banner {
+  min-height: 80vh;
+  background: linear-gradient(rgba(5, 20, 40, 0.72), rgba(5, 20, 40, 0.72)), url('https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+}
+.portfolio-banner .display-6,
+.portfolio-banner .text-dark,
+.portfolio-banner .text-muted,
+.portfolio-banner .lead {
+  color: #ffffff !important;
+}
+.portfolio-banner .text-muted {
+  opacity: 0.9;
+}
+.hero-content {
+  background: rgba(255, 255, 255, 0.08);
+  padding: 2rem;
+  border-radius: 20px;
+  backdrop-filter: blur(6px);
+}
+.hero-card,
+.about-card,
+.feature-card,
+.project-card,
+.client-card,
+.contact-card,
+.info-box {
+  background: #ffffff;
+  border: 1px solid #e5ecf7;
+}
+.feature-card:hover,
+.project-card:hover,
+.client-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(20, 33, 61, 0.08);
+  transition: all 0.25s ease;
+}
+.project-image {
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+.form-control {
+  border-radius: 10px;
+  border-color: #d7e2f3;
+}
+.form-control:focus {
+  border-color: #2d6cdf;
+  box-shadow: 0 0 0 0.2rem rgba(45, 108, 223, 0.15);
+}

@@ -15,7 +15,7 @@
     <nav class="navbar navbar-expand-lg bg-body-tertiary py-3 border-bottom">
   <div class="container">
     <a class="navbar-brand fw-bold text-primary" href="#">
-      <i class="bi bi-briefcase-fill me-2"></i>DevPortfolio
+      <i class="bi bi-briefcase-fill me-2"></i>Portfolio
     </a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navClassic" aria-controls="navClassic" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
@@ -25,7 +25,7 @@
         <li class="nav-item"><a class="nav-link " aria-current="page" href="index.html">Home</a></li>
         <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
         <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
-        <li class="nav-item"><a class="nav-link" href="clients.html">Work</a></li>
+        <li class="nav-item"><a class="nav-link" href="clients.html">Clients</a></li>
                 <li class="nav-item"><a class="nav-link" href="portfolio.html">Portfolio</a></li>
         <li class="nav-item"><a class="nav-link" href="contact.html">contact</a></li>
       </ul>
@@ -35,6 +35,47 @@
 </nav>
 <!-- Header Part End  -->
     <!-- Banner Part Start  -->
+    <section class="page-hero portfolio-banner py-5">
+      <div class="container py-5">
+        <div class="text-center mb-5">
+          <span class="badge rounded-pill bg-primary px-3 py-2 mb-3">Portfolio</span>
+          <h2 class="display-6 fw-bold text-dark mb-3">Selected work that reflects my style and focus.</h2>
+          <p class="text-muted mx-auto" style="max-width: 700px;">Here are a few recent directions I’ve explored through clean UI, strong messaging, and thoughtful user experience.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card rounded-4 h-100 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100 project-image" alt="AI landing page preview">
+              <div class="p-4">
+                <h4 class="h5 fw-bold mb-2">AI Landing Page</h4>
+                <p class="text-muted mb-3">A modern product page built to highlight AI benefits with clarity and trust.</p>
+                <span class="badge text-bg-light">UI Design</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card rounded-4 h-100 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100 project-image" alt="Creative portfolio preview">
+              <div class="p-4">
+                <h4 class="h5 fw-bold mb-2">Creative Portfolio</h4>
+                <p class="text-muted mb-3">A personal showcase with strong typography, clean structure, and visual pacing.</p>
+                <span class="badge text-bg-light">Portfolio</span>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6 col-lg-4">
+            <div class="project-card rounded-4 h-100 overflow-hidden">
+              <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" class="img-fluid w-100 project-image" alt="Business website preview">
+              <div class="p-4">
+                <h4 class="h5 fw-bold mb-2">Business Site</h4>
+                <p class="text-muted mb-3">A professional website created to support growth, trust, and easy communication.</p>
+                <span class="badge text-bg-light">Business</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
      <!-- Banner Part End  -->
       <!-- Footer Part Start -->
@@ -42,7 +83,7 @@
   <div class="container py-4">
     <div class="row g-4">
       <div class="col-lg-4">
-        <h5 class="fw-bold text-primary mb-3"><i class="bi bi-cpu me-2"></i>BootsCraft</h5>
+        <h5 class="fw-bold text-primary mb-3"><i class="bi bi-briefcase-fill me-2"></i>Portfolio</h5>
         <p class="small text-muted mb-4">A complete Bootstrap component catalog built for developer efficiency. Copy, modify, and deploy clean components in seconds.</p>
         <div class="d-flex gap-3 text-muted">
           <a href="#" class="text-reset"><i class="bi bi-github"></i></a>
@@ -78,6 +119,7 @@
       <span class="small text-muted">&copy; 2026 BootsCraft. Open source under MIT License.</span>
       <span class="small text-muted"><a href="#" class="text-reset text-decoration-none me-3">Privacy</a><a href="#" class="text-reset text-decoration-none">Terms</a></span>
     </div>
+    <p class="small text-muted mt-3 mb-0">&copy; <span id="copyright-year"></span> Amar AI. Current Time: <span id="current-time"></span></p>
   </div>
 </footer>
        <!-- Footer Part End  -->
